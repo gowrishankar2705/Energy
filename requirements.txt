@@ -1,0 +1,12 @@
+streamlit
+streamlit-autorefresh
+gspread
+google-auth
+pandas
+numpy
+plotly
+tensorflow
+scikit-learn
+holidays
+prophet
+pytz
